@@ -352,37 +352,9 @@
 
 ### Cualquier cambio realizado en los mensajes de alerta se aplicará en tiempo real, garantizando una actualización inmediata.
 
-## HU25: Navegación por Cartelera
-
-### Como usuario,
-### Quiero poder ver la cartelera de películas disponibles,
-### Para conocer qué opciones tengo antes de comprar un boleto.
-
-## Criterios de aceptación:
-
-### El sistema mostrará una lista de películas disponibles con su imagen, sinopsis, clasificación y duración.
-
-### Se permitirá filtrar por género, horarios y formatos (2D, 3D, IMAX, etc.).
-
-### La información se actualizará en tiempo real para reflejar cambios en la programación.
-
-## HU26: Selección de Función y Horario
-
-### Como usuario,
-### Quiero elegir la fecha y horario de la función,
-### Para asistir a la película en el momento que más me convenga.
-
-## Criterios de aceptación:
-
-### El sistema permitirá seleccionar entre varias funciones disponibles para cada película.
-
-### Se mostrará la disponibilidad de asientos en tiempo real.
-
-### Se bloquearán funciones pasadas o sin disponibilidad.
-
 ## HU25: Acceso de Visitantes
 
-### Como recepcionista del edificio,
+### Como usuario,
 ### Quiero poder registrar a los visitantes y generarles pases de acceso temporales,
 ### Para controlar y gestionar su ingreso al edificio.
 
@@ -530,7 +502,7 @@
 ### El ascensor solo se detendrá en los pisos a los que el usuario tiene permiso de acceso.
 ### El sistema registrará los accesos a los pisos realizados por cada usuario.
 
-## HU38: Gestión de Visitantes con Citas Programadas
+## HU38: Gestión de Visitantes con Citas Programadas (citofonía)
 
 ### Como recepcionista del edificio,
 ### Quiero poder registrar a los visitantes con citas programadas con anticipación,
