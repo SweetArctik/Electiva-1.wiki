@@ -380,218 +380,88 @@
 
 ### Se bloquearán funciones pasadas o sin disponibilidad.
 
-## HU27: Reserva de Asientos
+## HU25: Acceso de Visitantes
 
-### Como usuario,
-### Quiero poder seleccionar mis asientos,
-### Para elegir la mejor ubicación dentro de la sala.
-
-## Criterios de aceptación:
-
-### Se mostrará un mapa interactivo de la sala con la disponibilidad de asientos.
-
-### Los asientos seleccionados permanecerán bloqueados temporalmente hasta completar la compra.
-
-### Se permitirá elegir entre diferentes categorías de asientos (VIP, estándar, accesibles).
-
-## HU28: Pago en Línea
-
-### Como usuario,
-### Quiero pagar mis boletos en línea,
-### Para evitar hacer fila en el cine.
+### Como recepcionista del edificio,
+### Quiero poder registrar a los visitantes y generarles pases de acceso temporales,
+### Para controlar y gestionar su ingreso al edificio.
 
 ## Criterios de aceptación:
 
-### Se admitirán pagos con tarjeta de crédito, débito y billeteras digitales.
+### La recepcionista podrá registrar a los visitantes en el sistema, ingresando sus datos personales (nombre, empresa, motivo de la visita) y la persona a la que visitarán.
+### El sistema generará un pase de acceso temporal (impreso o digital) con un código QR o un número de identificación único.
+### El pase de acceso será válido solo por el tiempo especificado y para las áreas autorizadas.
+### El sistema registrará la hora de ingreso y salida de cada visitante.
 
-### Se mostrará un resumen de la compra antes de confirmar el pago.
+## HU27: Reportes Personalizados
 
-### El sistema validará la transacción y enviará un boleto electrónico una vez aprobado el pago.
-
-## HU29: Generación de Boleto Electrónico
-
-### Como usuario,
-### Quiero recibir un boleto electrónico con un código QR,
-### Para ingresar al cine sin necesidad de imprimirlo.
-
-## Criterios de aceptación:
-
-### Una vez realizada la compra, se generará un boleto con un código QR único.
-
-### El boleto será enviado por correo electrónico y estará disponible en la cuenta del usuario.
-
-### El sistema permitirá descargar el boleto en formato PDF.
-
-## HU30: Historial de Compras
-
-### Como usuario registrado,
-### Quiero acceder a mi historial de compras,
-### Para consultar mis boletos adquiridos y ver funciones pasadas.
+### Como administrador del sistema,
+### Quiero poder generar reportes personalizados de acceso,
+### Para obtener información específica sobre la actividad en el edificio.
 
 ## Criterios de aceptación:
 
-### Se mostrará un historial con detalles de cada compra (fecha, película, asientos, monto).
+### El sistema permitirá al administrador seleccionar diferentes criterios para generar reportes, como rango de fechas, usuarios, puertas, áreas, etc.
+### Los reportes se podrán exportar en diferentes formatos (CSV, PDF, Excel) para su análisis y uso.
+### El sistema ofrecerá plantillas de reportes predefinidos para consultas comunes (accesos por usuario, accesos por puerta, accesos no autorizados, etc.).
 
-### Se permitirá descargar o reenviar boletos electrónicos.
+## HU28: Notificaciones Personalizadas
 
-## HU31: Cancelación y Reembolso
-
-### Como usuario,
-### Quiero cancelar mi compra y recibir un reembolso,
-### Para corregir errores o si no puedo asistir a la función.
-
-## Criterios de aceptación:
-
-### Se permitirán cancelaciones dentro de un período determinado antes de la función.
-
-### Dependiendo de la política del cine, se podrá recibir un reembolso total o parcial.
-
-Por supuesto, aquí está el texto con los numerales (#) añadidos para indicar los niveles de encabezado, en un formato de "editor de código" para que los encabezados se vean reflejados correctamente:
-
-## HU32: Canje de Cupones de Descuento
-
-### Como usuario,
-### Quiero aplicar cupones de descuento en mi compra,
-### Para ahorrar dinero en mis boletos.
+### Como usuario del sistema,
+### Quiero poder configurar notificaciones personalizadas,
+### Para recibir alertas sobre eventos específicos que me interesen.
 
 ## Criterios de aceptación:
 
-### Se permitirá ingresar un código de cupón antes del pago.
+### El sistema permitirá a los usuarios seleccionar qué tipo de notificaciones desean recibir (accesos denegados, puertas abiertas, alertas de emergencia, etc.).
+### Los usuarios podrán elegir el medio por el cual desean recibir las notificaciones (correo electrónico, SMS, notificaciones push).
+### El sistema permitirá configurar horarios y frecuencias para las notificaciones.
 
-### El sistema validará la vigencia y aplicabilidad del cupón.
+## HU29: Integración con el Sistema de Recursos Humanos
 
-## HU33: Programa de Lealtad
-
-### Como usuario frecuente,
-### Quiero acumular puntos por mis compras,
-### Para canjearlos por boletos gratis o descuentos.
-
-## Criterios de aceptación:
-
-### Los usuarios registrados acumularán puntos por cada compra.
-
-### Se permitirá canjear puntos por beneficios dentro de la plataforma.
-
-## HU34: Recordatorio de Función
-
-### Como usuario,
-### Quiero recibir un recordatorio antes de mi función,
-### Para no olvidar la hora de mi película.
+### Como administrador del sistema,
+### Quiero integrar el sistema de control de acceso con el sistema de recursos humanos,
+### Para automatizar la gestión de usuarios y permisos.
 
 ## Criterios de aceptación:
 
-### Se enviará un correo electrónico y/o notificación antes de la función.
+### El sistema se integrará con el sistema de recursos humanos para obtener información actualizada sobre los empleados (altas, bajas, cambios de departamento, etc.).
+### Los usuarios se crearán y actualizarán automáticamente en el sistema de control de acceso según la información del sistema de recursos humanos.
+### Los permisos de acceso se asignarán automáticamente según el rol y el departamento de cada empleado.
 
-### El usuario podrá configurar el tiempo de anticipación del recordatorio.
+## HU30: Acceso Peatonal y Vehicular
 
-## HU35: Modo Invitado para Compra Rápida
-
-### Como usuario ocasional,
-### Quiero comprar boletos sin registrarme,
-### Para no tener que crear una cuenta.
-
-## Criterios de aceptación:
-
-### Se permitirá la compra sin cuenta con solo ingresar un correo electrónico.
-
-### Se enviará el boleto al correo proporcionado.
-
-## HU36: Calificación y Reseñas de Películas
-
-### Como usuario,
-### Quiero calificar y escribir reseñas sobre las películas,
-### Para compartir mi opinión con otros.
+### Como usuario del sistema,
+### Quiero poder acceder al edificio tanto a pie como en vehículo,
+### Para mayor comodidad.
 
 ## Criterios de aceptación:
 
-### Se permitirá a los usuarios registrados calificar con estrellas y dejar comentarios.
+### El sistema permitirá configurar diferentes tipos de acceso (peatonal y vehicular) para usuarios y visitantes.
+### El acceso vehicular se podrá realizar mediante tarjetas RFID, lectores de placas o sistemas de reconocimiento biométrico.
+### El sistema registrará los accesos peatonales y vehiculares de forma independiente.
 
-### Las reseñas estarán disponibles para otros usuarios antes de comprar boletos.
+## HU31: Autenticación de Dos Factores
 
-## HU37: Notificaciones de Estrenos
-
-### Como usuario,
-### Quiero recibir notificaciones sobre próximos estrenos,
-### Para estar informado de las nuevas películas.
-
-## Criterios de aceptación:
-
-### Se permitirá a los usuarios suscribirse a alertas de estrenos por género o director.
-
-## HU38: Integración con Redes Sociales
-
-### Como usuario,
-### Quiero compartir mis compras y reseñas en redes sociales,
-### Para recomendar películas a mis amigos.
+### Como usuario del sistema,
+### Quiero tener la opción de habilitar la autenticación de dos factores,
+### Para mayor seguridad al acceder al sistema.
 
 ## Criterios de aceptación:
 
-### Se incluirán botones para compartir en redes como Facebook y Twitter.
+### El sistema permitirá habilitar la autenticación de dos factores para el acceso a la plataforma de administración.
+### Al iniciar sesión, se requerirá un segundo factor de autenticación (código enviado por SMS, aplicación de autenticación, etc.).
+### El sistema ofrecerá diferentes opciones para el segundo factor de autenticación.
 
-## HU39: Compra de Snacks en Línea
+## HU32: Acceso a Áreas Restringidas
 
-### Como usuario,
-### Quiero comprar snacks junto con mis boletos,
-### Para evitar filas en la dulcería.
-
-## Criterios de aceptación:
-
-### Se permitirá añadir combos de palomitas y refrescos al carrito de compra.
-
-## HU40: Múltiples Métodos de Pago
-
-### Como usuario,
-### Quiero pagar con diferentes métodos (tarjetas, PayPal, criptomonedas),
-### Para elegir el que más me convenga.
+### Como usuario autorizado,
+### Quiero poder acceder a áreas restringidas (laboratorios, salas de servidores, etc.) utilizando mi credencial,
+### Para realizar mis tareas laborales.
 
 ## Criterios de aceptación:
 
-### El sistema soportará pagos con tarjetas, billeteras digitales y PayPal.
+### El sistema permitirá asignar permisos de acceso a áreas restringidas a usuarios específicos según su rol y responsabilidades.
+### Al intentar acceder a un área restringida, el sistema verificará la validez de la credencial y los permisos del usuario.
+### Si el usuario tiene los permisos necesarios, se le permitirá el acceso. De lo contrario, se le denegará el acceso y se registrará el intento.
 
-## HU41: Función en Modo Nocturno
-
-### Como usuario,
-### Quiero activar un modo nocturno en la plataforma,
-### Para reducir la fatiga visual en entornos oscuros.
-
-## Criterios de aceptación:
-
-### Se incluirá una opción para alternar entre modo claro y oscuro.
-
-## HU42: Compra de Boletos para Amigos
-
-### Como usuario,
-### Quiero comprar boletos para mis amigos y compartirlos,
-### Para que cada uno tenga su propio acceso.
-
-## Criterios de aceptación:
-
-### Se podrá enviar cada boleto a un correo diferente.
-
-## HU43: Chat de Soporte en Vivo
-
-### Como usuario,
-### Quiero contactar soporte en vivo,
-### Para resolver dudas o problemas con mi compra.
-
-## Criterios de aceptación:
-
-### Se ofrecerá un chat en tiempo real con agentes disponibles.
-
-## HU44: Comprar entradas para otras personas
-
-### Como usuario,
-### Quiero poder comprar entradas para otras personas,
-### Para regalar o invitar a mis amigos y familiares.
-
-## Criterios de aceptación:
-
-### Se podrá seleccionar la cantidad de entradas a comprar.
-### Se podrá especificar el nombre y correo electrónico de cada persona que recibirá una entrada.
-### Opcionalmente, se podrá agregar un mensaje personalizado para cada destinatario.
-### El sistema enviará un correo electrónico a cada destinatario con su entrada y las instrucciones para acceder a la función.
-### El comprador recibirá un correo electrónico con la confirmación de la compra y la lista de destinatarios.
-### Se podrá reenviar las entradas a los destinatarios en caso de que no las hayan recibido o las hayan extraviado.
-
-### Se podrá seleccionar si los destinatarios recibirán las entradas de inmediato o en una fecha y hora específica.
-### Se podrá previsualizar el correo electrónico que recibirán los destinatarios antes de enviarlo.
