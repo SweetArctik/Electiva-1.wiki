@@ -619,28 +619,3 @@
 ### El sistema permitirá generar tarjetas de visitante con un código QR o un número de identificación único.
 ### La recepcionista podrá imprimir las tarjetas de visitante en una impresora designada.
 ### Los visitantes podrán utilizar las tarjetas para acceder a las áreas autorizadas.
-### El sistema registrará los accesos realizados con las tarjetas de visitante.
-
-## HU45: Acceso con Código QR en Dispositivo Móvil
-
-### Como usuario del sistema,
-### Quiero poder acceder a las puertas utilizando un código QR que se muestra en la pantalla de mi dispositivo móvil,
-### Para mayor comodidad y evitar tener que cargar con tarjetas físicas.
-
-## Criterios de aceptación:
-
-### El sistema permitirá generar códigos QR para los usuarios.
-### Los usuarios podrán mostrar los códigos QR en la pantalla de sus dispositivos móviles para acceder a las puertas.
-### Se podrán utilizar lectores de acceso compatibles con códigos QR para abrir las puertas.
-### El sistema verificará la validez del código QR antes de permitir el acceso.
-
-## HU46: Comprar entradas para otras personas
-
-### Como usuario,
-### Quiero poder comprar entradas para otras personas,
-### Para regalar o invitar a mis amigos y familiares.
-
-## Criterios de aceptación:
-
-### 1. Se podrá seleccionar la cantidad de entradas a comprar.
-### 2. Se podrá especificar el nombre y correo electrónico de cada persona que recibirá una entrada.
