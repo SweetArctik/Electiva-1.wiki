@@ -465,3 +465,182 @@
 ### Al intentar acceder a un área restringida, el sistema verificará la validez de la credencial y los permisos del usuario.
 ### Si el usuario tiene los permisos necesarios, se le permitirá el acceso. De lo contrario, se le denegará el acceso y se registrará el intento.
 
+## HU33: Monitoreo de Alarmas
+
+### Como administrador del sistema,
+### Quiero poder monitorear el estado de las alarmas (incendio, robo, etc.) en tiempo real,
+### Para garantizar la seguridad del edificio y tomar acciones inmediatas en caso de emergencia.
+
+## Criterios de aceptación:
+
+### El sistema mostrará un panel de control con el estado de todas las alarmas (activadas, desactivadas, en alerta).
+### El administrador podrá ver la ubicación de cada alarma en un mapa del edificio.
+### El sistema registrará todos los eventos relacionados con las alarmas (activación, desactivación, alertas).
+### El administrador recibirá notificaciones en tiempo real sobre cualquier cambio en el estado de las alarmas.
+
+## HU34: Gestión de Usuarios con Múltiples Credenciales
+
+### Como administrador del sistema,
+### Quiero poder asignar múltiples credenciales (tarjetas, códigos PIN, credenciales móviles) a un mismo usuario,
+### Para que los usuarios tengan diferentes opciones de acceso y puedan usar la credencial que les sea más conveniente en cada momento.
+
+## Criterios de aceptación:
+
+### El sistema permitirá vincular múltiples credenciales a un mismo usuario.
+### El usuario podrá elegir qué credencial utilizar al intentar acceder a una puerta.
+### El sistema registrará qué credencial se utilizó en cada acceso.
+### El administrador podrá ver todas las credenciales asignadas a un usuario en el panel de control.
+
+## HU35: Acceso Diferenciado por Horario
+
+### Como administrador del sistema,
+### Quiero poder configurar diferentes horarios de acceso para cada usuario o grupo de usuarios,
+### Para restringir el acceso a ciertas áreas fuera del horario laboral o en días específicos.
+
+## Criterios de aceptación:
+
+### El sistema permitirá definir horarios de acceso diferentes para cada usuario o grupo de usuarios.
+### Se podrán configurar restricciones de acceso por día de la semana y hora del día.
+### El sistema denegará el acceso a los usuarios que intenten ingresar fuera de su horario permitido.
+### El administrador podrá ver los horarios de acceso configurados para cada usuario o grupo en el panel de control.
+
+## HU36: Acceso con Reconocimiento Biométrico
+
+### Como usuario del sistema,
+### Quiero poder acceder a las puertas utilizando reconocimiento biométrico (huella digital, reconocimiento facial),
+### Para mayor comodidad y seguridad.
+
+## Criterios de aceptación:
+
+### El sistema permitirá registrar datos biométricos de los usuarios (huellas digitales, rostros).
+### Se podrán utilizar lectores biométricos para verificar la identidad de los usuarios al intentar acceder a las puertas.
+### El sistema verificará la identidad del usuario mediante reconocimiento biométrico antes de permitir el acceso.
+### El sistema registrará los accesos realizados mediante reconocimiento biométrico.
+
+## HU37: Integración con Sistemas de Control de Ascensores
+
+### Como administrador del sistema,
+### Quiero poder integrar el sistema de control de acceso con el sistema de control de ascensores,
+### Para restringir el acceso a ciertos pisos a usuarios específicos y mejorar la seguridad del edificio.
+
+## Criterios de aceptación:
+
+### El sistema se integrará con el sistema de control de ascensores para verificar la identidad de los usuarios al intentar acceder a los pisos.
+### Se podrán asignar permisos de acceso a pisos específicos a usuarios o grupos de usuarios.
+### El ascensor solo se detendrá en los pisos a los que el usuario tiene permiso de acceso.
+### El sistema registrará los accesos a los pisos realizados por cada usuario.
+
+## HU38: Gestión de Visitantes con Citas Programadas
+
+### Como recepcionista del edificio,
+### Quiero poder registrar a los visitantes con citas programadas con anticipación,
+### Para agilizar su ingreso al edificio y mejorar la experiencia de visita.
+
+## Criterios de aceptación:
+
+### El sistema permitirá registrar citas de visitantes con anticipación, ingresando sus datos personales, la persona a la que visitarán, la fecha y hora de la cita.
+### Se podrá enviar una invitación al visitante con un código QR o un número de identificación único para agilizar su ingreso.
+### La recepcionista podrá ver la lista de visitantes con citas programadas en el panel de control.
+### El sistema generará un pase de acceso temporal para el visitante al momento de su llegada, utilizando la información de la cita programada.
+
+## HU39: Alertas de Puertas Forzadas
+
+### Como administrador del sistema,
+### Quiero recibir alertas en tiempo real cuando se detecte que una puerta ha sido forzada,
+### Para tomar acciones inmediatas y prevenir robos o intrusiones.
+
+## Criterios de aceptación:
+
+### El sistema detectará cuando una puerta ha sido forzada (abierta sin autorización, golpeada, etc.).
+### Se enviará una alerta al administrador de manera inmediata por correo electrónico, SMS o notificación push.
+### La alerta incluirá información detallada sobre la puerta forzada, como su ubicación y hora del incidente.
+### El evento quedará registrado en el sistema, permitiendo su análisis y seguimiento.
+
+## HU40: Bloqueo de Acceso por Intento Fallido
+
+### Como usuario del sistema,
+### Quiero que mi acceso sea bloqueado temporalmente si ingreso incorrectamente mi contraseña o código PIN varias veces,
+### Para proteger mi cuenta de accesos no autorizados.
+
+## Criterios de aceptación:
+
+### El sistema bloqueará temporalmente el acceso de un usuario si ingresa incorrectamente su contraseña o código PIN un número determinado de veces.
+### El usuario recibirá un mensaje indicando que su acceso ha sido bloqueado y el tiempo que deberá esperar para volver a intentarlo.
+### El sistema registrará todos los intentos de acceso fallidos.
+### El administrador podrá desbloquear el acceso de un usuario manualmente en caso de ser necesario.
+
+## HU41: Acceso con Credencial Virtual en Dispositivo Móvil
+
+### Como usuario del sistema,
+### Quiero poder acceder a las puertas utilizando una credencial virtual almacenada en mi dispositivo móvil (smartphone, smartwatch),
+### Para mayor comodidad y evitar tener que cargar con tarjetas físicas.
+
+## Criterios de aceptación:
+
+### El sistema permitirá generar credenciales virtuales para los usuarios.
+### Los usuarios podrán descargar y almacenar sus credenciales virtuales en sus dispositivos móviles.
+### Se podrán utilizar lectores de acceso compatibles con credenciales virtuales para abrir las puertas.
+### El sistema verificará la validez de la credencial virtual antes de permitir el acceso.
+
+## HU42: Gestión de Grupos de Acceso
+
+### Como administrador del sistema,
+### Quiero poder crear grupos de acceso para usuarios con permisos similares,
+### Para simplificar la gestión de permisos y facilitar la asignación de acceso a áreas específicas.
+
+## Criterios de aceptación:
+
+### El sistema permitirá crear grupos de acceso y asignarles permisos específicos.
+### Se podrán agregar usuarios a los grupos de acceso.
+### Los usuarios heredarán los permisos del grupo al que pertenecen.
+### El administrador podrá modificar los permisos de un grupo y los cambios se aplicarán a todos los usuarios que pertenecen a él.
+
+## HU43: Integración con Sistemas de Video Citofonía
+
+### Como recepcionista del edificio,
+### Quiero poder integrar el sistema de control de acceso con el sistema de video citofonía,
+### Para poder identificar a los visitantes que solicitan acceso y autorizar su ingreso de forma remota.
+
+## Criterios de aceptación:
+
+### El sistema se integrará con el sistema de video citofonía para mostrar la imagen del visitante en la pantalla de la recepcionista.
+### La recepcionista podrá comunicarse con el visitante a través del sistema de video citofonía.
+### La recepcionista podrá autorizar el acceso del visitante de forma remota a través del sistema de control de acceso.
+### El sistema registrará todas las llamadas y accesos realizados a través del sistema de video citofonía.
+
+## HU44: Acceso con Tarjeta de Visitante Impresa
+
+### Como recepcionista del edificio,
+### Quiero poder imprimir tarjetas de visitante con un código QR o un número de identificación único,
+### Para facilitar el acceso y la identificación de los visitantes dentro del edificio.
+
+## Criterios de aceptación:
+
+### El sistema permitirá generar tarjetas de visitante con un código QR o un número de identificación único.
+### La recepcionista podrá imprimir las tarjetas de visitante en una impresora designada.
+### Los visitantes podrán utilizar las tarjetas para acceder a las áreas autorizadas.
+### El sistema registrará los accesos realizados con las tarjetas de visitante.
+
+## HU45: Acceso con Código QR en Dispositivo Móvil
+
+### Como usuario del sistema,
+### Quiero poder acceder a las puertas utilizando un código QR que se muestra en la pantalla de mi dispositivo móvil,
+### Para mayor comodidad y evitar tener que cargar con tarjetas físicas.
+
+## Criterios de aceptación:
+
+### El sistema permitirá generar códigos QR para los usuarios.
+### Los usuarios podrán mostrar los códigos QR en la pantalla de sus dispositivos móviles para acceder a las puertas.
+### Se podrán utilizar lectores de acceso compatibles con códigos QR para abrir las puertas.
+### El sistema verificará la validez del código QR antes de permitir el acceso.
+
+## HU46: Comprar entradas para otras personas
+
+### Como usuario,
+### Quiero poder comprar entradas para otras personas,
+### Para regalar o invitar a mis amigos y familiares.
+
+## Criterios de aceptación:
+
+### 1. Se podrá seleccionar la cantidad de entradas a comprar.
+### 2. Se podrá especificar el nombre y correo electrónico de cada persona que recibirá una entrada.
