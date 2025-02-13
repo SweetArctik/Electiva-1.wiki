@@ -1,18 +1,18 @@
-Sistema de Control de Acceso para un Edificio
+# Sistema de Control de Acceso para un Edificio
 
-Introducción
+## Introducción
 
-Este documento contiene las historias de usuario y los criterios de aceptación para el desarrollo del sistema de control de acceso para un edificio.
+## Este documento contiene las historias de usuario y los criterios de aceptación para el desarrollo del sistema de control de acceso para un edificio.
 
-Historias de Usuario
+# Historias de Usuario
 
-HU1: Registro de Usuarios
+## HU1: Registro de Usuarios
 
-Como administrador del sistema,Quiero poder registrar nuevos usuarios,Para que puedan acceder a las áreas autorizadas.
+### Como administrador del sistema,Quiero poder registrar nuevos usuarios,Para que puedan acceder a las áreas autorizadas.
 
-Criterios de aceptación:
+## Criterios de aceptación:
 
-El administrador tendrá el poder de registrar nuevos usuarios en el sistema, ingresando su nombre, correo electrónico, rol y credenciales de acceso.
+### El administrador tendrá el poder de registrar nuevos usuarios en el sistema, ingresando su nombre, correo electrónico, rol y credenciales de acceso.
 
 Para asegurar la integridad de los datos, el sistema verificará que el correo electrónico proporcionado no haya sido registrado antes.
 
