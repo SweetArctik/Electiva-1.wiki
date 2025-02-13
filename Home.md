@@ -360,7 +360,7 @@
 
 ## Criterios de aceptación:
 
-### La recepcionista podrá registrar a los visitantes en el sistema, ingresando sus datos personales (nombre, empresa, motivo de la visita) y la persona a la que visitarán.
+### el usuario podrá registrar a los visitantes en el sistema, ingresando sus datos personales (nombre, empresa, motivo de la visita) y la persona a la que visitarán.
 ### El sistema generará un pase de acceso temporal (impreso o digital) con un código QR o un número de identificación único.
 ### El pase de acceso será válido solo por el tiempo especificado y para las áreas autorizadas.
 ### El sistema registrará la hora de ingreso y salida de cada visitante.
@@ -504,7 +504,7 @@
 
 ## HU38: Gestión de Visitantes con Citas Programadas (citofonía)
 
-### Como recepcionista del edificio,
+### Como usuario del edificio,
 ### Quiero poder registrar a los visitantes con citas programadas con anticipación,
 ### Para agilizar su ingreso al edificio y mejorar la experiencia de visita.
 
@@ -512,7 +512,7 @@
 
 ### El sistema permitirá registrar citas de visitantes con anticipación, ingresando sus datos personales, la persona a la que visitarán, la fecha y hora de la cita.
 ### Se podrá enviar una invitación al visitante con un código QR o un número de identificación único para agilizar su ingreso.
-### La recepcionista podrá ver la lista de visitantes con citas programadas en el panel de control.
+### el usuario podrá ver la lista de visitantes con citas programadas en el panel de control.
 ### El sistema generará un pase de acceso temporal para el visitante al momento de su llegada, utilizando la información de la cita programada.
 
 ## HU39: Alertas de Puertas Forzadas
@@ -569,25 +569,25 @@
 
 ## HU43: Integración con Sistemas de Video Citofonía
 
-### Como recepcionista del edificio,
+### Como usuario del edificio,
 ### Quiero poder integrar el sistema de control de acceso con el sistema de video citofonía,
 ### Para poder identificar a los visitantes que solicitan acceso y autorizar su ingreso de forma remota.
 
 ## Criterios de aceptación:
 
-### El sistema se integrará con el sistema de video citofonía para mostrar la imagen del visitante en la pantalla de la recepcionista.
-### La recepcionista podrá comunicarse con el visitante a través del sistema de video citofonía.
-### La recepcionista podrá autorizar el acceso del visitante de forma remota a través del sistema de control de acceso.
+### El sistema se integrará con el sistema de video citofonía para mostrar la imagen del visitante en la pantalla de el usuario.
+### el usuario podrá comunicarse con el visitante a través del sistema de video citofonía.
+### el usuario podrá autorizar el acceso del visitante de forma remota a través del sistema de control de acceso.
 ### El sistema registrará todas las llamadas y accesos realizados a través del sistema de video citofonía.
 
 ## HU44: Acceso con Tarjeta de Visitante Impresa
 
-### Como recepcionista del edificio,
+### Como usuario del edificio,
 ### Quiero poder imprimir tarjetas de visitante con un código QR o un número de identificación único,
 ### Para facilitar el acceso y la identificación de los visitantes dentro del edificio.
 
 ## Criterios de aceptación:
 
 ### El sistema permitirá generar tarjetas de visitante con un código QR o un número de identificación único.
-### La recepcionista podrá imprimir las tarjetas de visitante en una impresora designada.
+### el usuario podrá imprimir las tarjetas de visitante en una impresora designada.
 ### Los visitantes podrán utilizar las tarjetas para acceder a las áreas autorizadas.
